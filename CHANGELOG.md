@@ -1,5 +1,9 @@
 # Monokai Pro for JetBrains Changelog
 
+## [2.2.7] - 2026-12-03
+
+- [fix] internal fixes
+
 ## [2.2.6] - 2026-11-11
 
 - [new] mysql icon
